@@ -1,0 +1,14 @@
+{
+  "suspect": ["Batch 47"],
+  "selected": ["Bristol", "Leeds"],
+  "moves": [
+    {"from":"Batch 47","to":"Sort A","units":60},
+    {"from":"Batch 18","to":"Sort A","units":40},
+    {"from":"Sort A","to":"Bristol","units":40},
+    {"from":"Sort A","to":"Leeds","units":40},
+    {"from":"Sort A","to":"Sort B","units":20},
+    {"from":"Batch 19","to":"Sort B","units":80},
+    {"from":"Sort B","to":"York","units":70},
+    {"from":"Sort B","to":"Derby","units":30}
+  ]
+}
